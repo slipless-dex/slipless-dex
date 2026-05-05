@@ -15,7 +15,7 @@
 
   <a href="https://slipless.xyz">website</a> &nbsp;·&nbsp;
   <a href="https://app.slipless.xyz">app</a> &nbsp;·&nbsp;
-  <a href="https://docs.slipless.xyz">docs</a> &nbsp;·&nbsp;
+  <a href="https://slipless-dex.github.io/docs/">docs</a> &nbsp;·&nbsp;
   <a href="https://twitter.com/slipless">twitter</a>
 
   <br /><br />
